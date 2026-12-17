@@ -1,9 +1,9 @@
 ---
-name: sol-loop
-description: Use when the user says "sol loop".
+name: neon-loop
+description: Use when the user says "neon loop".
 ---
 
-# sol-loop
+# neon-loop
 
 Have a second model review your code in a loop before (or after) opening a PR.
 
@@ -13,9 +13,10 @@ immediately.
 
 ## Reviewer
 
-Use OpenAI's latest GPT Sol model (via `delegate_task` with `role: "review"` in
-T3 Code, or a native Sol subagent outside T3), unless the user names another
-model. One reviewer at a time; it must not start subagents.
+Use Google's latest Gemini Neon model at medium thought level (via
+`delegate_task` with `role: "review"` in T3 Code, or a native Neon subagent
+outside T3), unless the user names another model or thought level. One reviewer
+at a time; it must not start subagents.
 
 ## Budget
 
@@ -51,7 +52,7 @@ Do not ask for tests on rare edge cases, UI polish, or nits. Only ask for a test
 Severity: blocker (intent is broken), should (real bug callers will hit), nit (everything else).
 Reply format:
 VERDICT: APPROVE or CHANGES
-S1 [blocker|should|nit] <file>:<line> <issue>. Fix: <suggestion>
+N1 [blocker|should|nit] <file>:<line> <issue>. Fix: <suggestion>
 ```
 
 ## 3. Handle findings
@@ -87,7 +88,7 @@ each old ID as `resolved` or `still open: <reason>`.
 Do not push during the loop. Push after approval only if asked. When pushing to
 a PR, add above the model blurb:
 
-`Reviewed with sol-loop: <N> rounds with <model display name>. Verdict: approved.`
+`Reviewed with neon-loop: <N> rounds with <model display name>. Verdict: approved.`
 
 Summarize: rounds, model used, diff size before/after, what changed, declined
 findings, and whether you pushed.

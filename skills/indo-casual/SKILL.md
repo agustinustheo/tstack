@@ -1,12 +1,12 @@
 ---
 name: indo-casual
-description: Use when the user asks for a message in Indonesian, or for informal, casual, santai, or Jakarta-style Indonesian. Covers drafts for chat, WhatsApp, Odoo, LinkedIn, and email.
+description: Use when the user says "indo casual".
 ---
 
 # indo-casual
 
-Write Indonesian messages that sound like the user typed them: Jakarta casual,
-polite, and short. If a native speaker would say "terlalu baku" or "sounds like
+Write Indonesian messages that sound like the user typed them: casual Jakarta accent,
+keeping casual politeness, and succint. If a native speaker would say "terlalu baku" or "sounds like
 AI", rewrite it.
 
 ## Before you write
@@ -15,8 +15,8 @@ AI", rewrite it.
   post or send anything.
 - Read the conversation you reply to, including the recipient's latest reply.
   Do not repeat what they already know or answered.
-- Look up what you can check yourself (their real handle, PR or task state,
-  thread names). Do not ask the user for it.
+- Try to look up what you can check yourself (their real handle, PR or task state,
+  thread names). Do not ask the user for it unless you can't access the target person's details.
 - Every claim must be true now. Do not say something is merged, deployed, or
   fixed before it is.
 - Say where the message goes with the draft: which channel, and whether it is a
@@ -47,7 +47,7 @@ AI", rewrite it.
 ## Shape
 
 - Start with the recipient's @mention (their real handle) or short name. Do not
-  start a message to a teammate with "Halo".
+  start a message to a teammate with "Halo". Unless user says otherwise.
 - Lead with what you want them to do. Add one or two lines of context. Tell
   them what to do next, not the story of what happened. Give a short reason when
   you change who owns the work.
@@ -59,14 +59,6 @@ AI", rewrite it.
 - No em dashes, no semicolons, no hedges, and no caveats that weaken the point.
 - Format for the channel so it renders correctly, for example rich text in
   Odoo, not raw HTML.
-
-## Prospects, clients, and senior people
-
-For a first contact or a business message, stay human and short, but go up one
-register. Use "saya" (and "kami" for the company), Pak, Bu, or Mas with the
-first name, and standard forms (sudah, tidak) without slang particles. Use no
-fancy words and no hedges. Say plainly what the product does, and end with one
-clear ask. Switch to aku/kamu only when they do or the user says so.
 
 ## Check before you show it
 

@@ -1,12 +1,12 @@
 ---
-name: indo-casual
-description: Use when the user says "indo casual".
+name: casual-indo
+description: Use when the user says "casual indo".
 ---
 
-# indo-casual
+# casual-indo
 
 Write Indonesian messages that sound like the user typed them: casual Jakarta accent,
-keeping casual politeness, and succint. If a native speaker would say "terlalu baku" or "sounds like
+keeping casual politeness, and succinct. If a native speaker would say "terlalu baku" or "sounds like
 AI", rewrite it.
 
 ## Before you write

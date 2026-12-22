@@ -9,8 +9,7 @@ Before auditing, address outstanding PR comments, fix known issues, and run
 checks (skip fixes to code being replaced).
 
 Run three read-only delegates in parallel (one flagship model from each of
-three different providers at high reasoning effort, such as Claude Opus, GPT
-Sol, and Gemini Pro, or whichever models the user names).
+the different providers with a default reasoning effort of "High" unless mentioned otherwise, such as Claude Opus 5.5 High, Claude Fable Medium, and Gemini Neon High, or whichever models the user names and the reasoning effort selected).
 
 For code reviews or `council N`, ask each delegate for a score out of 10. Tell
 them to flag low-value or redundant tests and not deduct points for missing
@@ -38,9 +37,9 @@ Rounds: 2
 
 | Delegate | Round 1 | Round 2 |
 | --- | --- | --- |
-| Claude Opus | 7/10 | 9/10 |
-| GPT Sol | 8/10 | 10/10 |
-| Gemini Pro | 7/10 | 9/10 |
+| Claude Opus 5.5 | 7/10 | 9/10 |
+| Claude Fable | 8/10 | 10/10 |
+| Gemini Neon | 7/10 | 9/10 |
 ```
 
 Write `no score` if a delegate omits one; never invent a score.

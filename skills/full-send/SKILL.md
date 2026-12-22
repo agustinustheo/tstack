@@ -24,17 +24,18 @@ Only assume this autonomy when the user explicitly says "full send".
 2. **Prove it:** Verify every change directly (repro before/after, repo checks,
    or running the app for UI/runtime work). Delete temporary repro tests unless
    they clear the repo's testing bar.
-3. **Open the PR:** Rebase onto the latest default branch and open a real PR
+3. **Get feedback:** Use the `neon-loop` skill to review the change.
+4. **Open the PR:** Rebase onto the latest default branch and open a real PR
    (not a draft) with a short problem/fix summary, a Verification note
    (`Tests kept: none` is fine), and your model/harness blurb. Attach
    screenshots when they help and you have a way to upload them.
-4. **Babysit to green:** Once the PR is filed, use `babysit-pr`
+5. **Babysit to green:** Once the PR is filed, use `babysit-pr`
    (`watch_pull_request` in T3 Code) to stay active through CI and review bots.
    Prove any fixes before pushing.
-5. **Merge:** When the merge gate passes, merge via the repo's normal method
+6. **Merge:** When the merge gate passes, merge via the repo's normal method
    (never `--admin`). If a merge queue or auto-merge is used, wait until GitHub
    shows the PR as merged.
-6. **Report:** Share the PR link, merge commit, proof, and decisions made.
+7. **Report:** Share the PR link, merge commit, proof, and decisions made.
 
 ## Merge gate
 
